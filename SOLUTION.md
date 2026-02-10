@@ -24,15 +24,15 @@
 **Screenshot 2: 6-Month Trend**
 ![6-Month Trend](screenshots/02-6-month-trend.png)
 
-**Total spend (last 6 months):** $_______________
+**Total spend (last 6 months):** $__________0_____
 
-**Average monthly:** $_______________
+**Average monthly:** $_______0________
 
-**Highest month:** _________________, $_______________
+**Highest month:** _________0_______, $_______0________
 
 **Reason for highest month:**
 ```
-_____________________________________________________________
+__________________________n/a___________________________________
 _____________________________________________________________
 ```
 
@@ -45,10 +45,7 @@ _____________________________________________________________
 
 **Observations about daily patterns:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+___n/a
 ```
 
 ---
@@ -61,11 +58,11 @@ _____________________________________________________________
 ![Top Services](screenshots/04-top-services.png)
 
 **Top 5 Services:**
-1. ___________________________: $_______________
-2. ___________________________: $_______________
-3. ___________________________: $_______________
-4. ___________________________: $_______________
-5. ___________________________: $_______________
+1. ___________________________: $___0____________
+2. ___________________________: $___0____________
+3. ___________________________: $___0____________
+4. ___________________________: $___0____________
+5. ___________________________: $__0_____________
 
 ---
 
@@ -74,17 +71,17 @@ _____________________________________________________________
 **Screenshot 5: EC2 Breakdown**
 ![EC2 Costs](screenshots/05-ec2-breakdown.png)
 
-**Most expensive instance type:** ___________________________
+**Most expensive instance type:** _______0____________________
 
-**Total EC2 cost (last month):** $_______________
+**Total EC2 cost (last month):** $____0___________
 
-**Percentage of total bill:** ___________%
+**Percentage of total bill:** _____0______%
 
 **Usage type breakdown:**
-- On-Demand: $_______________
-- Reserved Instances: $_______________
-- Spot Instances: $_______________
-- Data Transfer: $_______________
+- On-Demand: $__________0_____
+- Reserved Instances: $_____0__________
+- Spot Instances: $________0_______
+- Data Transfer: $___0____________
 
 ---
 
@@ -93,19 +90,19 @@ _____________________________________________________________
 **Screenshot 6: S3 Breakdown**
 ![S3 Costs](screenshots/06-s3-breakdown.png)
 
-**Total S3 cost:** $_______________
+**Total S3 cost:** $___0____________
 
-**Storage cost:** $_______________
+**Storage cost:** $_____0__________
+0
+**Request cost:** $_________0______
 
-**Request cost:** $_______________
-
-**Data transfer cost:** $_______________
+**Data transfer cost:** $___0
 
 **Storage breakdown by class:**
-- Standard: $_______________
-- Intelligent-Tiering: $_______________
-- Glacier: $_______________
-- Other: $_______________
+- Standard: $0
+- Intelligent-Tiering: 0
+- Glacier: $0
+- Other: $0
 
 ---
 
@@ -116,14 +113,13 @@ _____________________________________________________________
 **Screenshot 7: Regional Costs**
 ![Regional Breakdown](screenshots/07-regional-costs.png)
 
-**Most expensive region:** ___________________________
+**Most expensive region:** 0
 
-**Cost:** $_______________
+**Cost:** $0
 
 **Are you using resources in regions you don't need?**
 ```
-_____________________________________________________________
-_____________________________________________________________
+n/a
 ```
 
 ---
@@ -136,16 +132,14 @@ _____________________________________________________________
 **Tags analyzed:** ☐ Environment ☐ Project ☐ Team ☐ None available yet
 
 **Cost breakdown by tag (if available):**
-- Tag key: ___________________________
-  - Value 1: _______________, $_______________
-  - Value 2: _______________, $_______________
-  - Value 3: _______________, $_______________
-
+- Tag key: N/a
 ---
 
 ## Part 5: Cost Allocation Tags
 
 ### Activated Tags
+
+         # no tags implemented 
 
 **Screenshot 9: Activated Tags**
 ![Cost Allocation Tags](screenshots/09-activated-tags.png)
@@ -156,40 +150,6 @@ _____________________________________________________________
 - [ ] Other: ___________________________
 
 **Activation date:** ___________________________
-
----
-
-### Tagging Strategy
-
-**Screenshot 10: Tagged Resources**
-![Tagged Resources](screenshots/10-tagged-resources.png)
-
-**Resources tagged:** _________
-
-**Tagging Plan:**
-
-**Tag 1:**
-- Key: ___________________________
-- Values: _______________, _______________, _______________
-- Purpose: _______________________________________________
-
-**Tag 2:**
-- Key: ___________________________
-- Values: _______________, _______________, _______________
-- Purpose: _______________________________________________
-
-**Tag 3:**
-- Key: ___________________________
-- Values: _______________, _______________, _______________
-- Purpose: _______________________________________________
-
-**How will these tags help with cost management?**
-```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-```
 
 ---
 
@@ -214,9 +174,7 @@ _____________________________________________________________
 ![Top Services Pie](screenshots/12-top-services-pie.png)
 
 **Top 3 services from pie chart:**
-1. ___________________________: _______%
-2. ___________________________: _______%
-3. ___________________________: _______%
+1. N/A
 
 ---
 
@@ -239,13 +197,13 @@ _____________________________________________________________
 **Screenshot 14: Anomaly Detection Monitor**
 ![Anomaly Monitor](screenshots/14-anomaly-monitor.png)
 
-**Monitor name:** ___________________________
+**Monitor name:** Immediate alert
 
-**Threshold:** $_______________
+**Threshold:** $10
 
 **SNS topic:** ___________________________
 
-**Email confirmed:** ☐ Yes ☐ No
+**Email confirmed:** x Yes ☐ No
 
 ---
 
@@ -255,9 +213,9 @@ _____________________________________________________________
 ![Service Monitor](screenshots/15-service-monitor.png)
 
 **Services monitored:**
-- [ ] EC2
-- [ ] S3
-- [ ] RDS
+- [x ] EC2
+- [x ] S3
+- [x ] RDS
 - [ ] Other: ___________________________
 
 ---
@@ -273,29 +231,28 @@ _____________________________________________________________
 
 **1. Recommendation:**
 ```
-_____________________________________________________________
+_______________N/A______________________________________________
 ```
-- Potential savings: $_______________/month
+- Potential savings: $________0_______/month
 - Effort to implement: ☐ Low ☐ Medium ☐ High
 - Will implement: ☐ Yes ☐ No ☐ Maybe
 
 **2. Recommendation:**
+```N/A____________________________________________
 ```
-_____________________________________________________________
-```
-- Potential savings: $_______________/month
+- Potential savings: $_______0________/month
 - Effort to implement: ☐ Low ☐ Medium ☐ High
 - Will implement: ☐ Yes ☐ No ☐ Maybe
 
 **3. Recommendation:**
 ```
-_____________________________________________________________
+_________________________N/A____________________________________
 ```
-- Potential savings: $_______________/month
+- Potential savings: $_______0________/month
 - Effort to implement: ☐ Low ☐ Medium ☐ High
 - Will implement: ☐ Yes ☐ No ☐ Maybe
 
-**Total potential savings:** $_______________/month
+**Total potential savings:** $______0_________/month
 
 ---
 
@@ -307,24 +264,24 @@ _____________________________________________________________
 **Idle resources identified:**
 
 **Unattached EBS Volumes:**
-- Count: _____
-- Total size: _____ GB
-- Monthly cost: $_______________
+- Count: 0
+- Total size: 0 GB
+- Monthly cost: $0
 
 **Unassociated Elastic IPs:**
-- Count: _____
-- Monthly cost: $_______________
+- Count: __0___
+- Monthly cost: $______0_________
 
 **Stopped EC2 Instances (still incurring EBS costs):**
-- Count: _____
-- Monthly cost: $_______________
+- Count: _0____
+- Monthly cost: $_______0________
 
 **Old Snapshots (>90 days):**
-- Count: _____
-- Total size: _____ GB
-- Monthly cost: $_______________
+- Count: __0___
+- Total size: _0____ GB
+- Monthly cost: $______0_________
 
-**Total idle resource cost:** $_______________/month
+**Total idle resource cost:** $______0_________/month
 
 ---
 
@@ -342,9 +299,9 @@ _____________________________________________________________
 | Term | Upfront | Monthly | Total Annual | Savings |
 |------|---------|---------|--------------|---------|
 | On-Demand | $0 | $_______ | $_______ | 0% |
-| 1-Year, No Upfront | $0 | $_______ | $_______ | ___% |
-| 1-Year, Partial Upfront | $_______ | $_______ | $_______ | ___% |
-| 1-Year, All Upfront | $_______ | $0 | $_______ | ___% |
+| 1-Year, No Upfront | $4.75 | $__57_____ | $_______ | ___% |
+| 1-Year, Partial Upfront | $____2.26___ | $___27____ | $_______ | ___% |
+| 1-Year, All Upfront | $___0____ | $53 | $_______ | ___% |
 
 **Recommendation:**
 ```
@@ -500,49 +457,41 @@ Deadline: ___________________________
 
 **Your answer:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+Cost explorer should be reviewed as often as possible to ensure maximum efficiency for the business.
+It will highlight any areas where spending might be too high.
+
 ```
 
 ### 2. Why are cost allocation tags important for enterprise AWS accounts?
 
 **Your answer:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+As there are many different AWS accounts that will be used for different areas, it is important to tag them so that it is easy
+to recognise which area the account is within when looking over cost optimisation.
 ```
 
 ### 3. Describe the trade-offs between Reserved Instances and On-Demand.
 
 **Your answer:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+Reserved instances are cheaper than on demand but are less flexible. There is no commitment period for on demand whereas 
+Reserved instances are normally 1-3 years. On demand are best for unpredictable loads where as RIs are better for steady 24/7 loads.
 ```
 
 ### 4. What is the value of Cost Anomaly Detection?
 
 **Your answer:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+This learns normal spending patterns and then alerts you when there are any unusual spikes. It also catches 
+areas that are silently using money such as EC2 instances left running.
 ```
 
 ### 5. How would you present cost optimization findings to non-technical stakeholders?
 
 **Your answer:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
-```
-
+I would present the money that can be saved first. For example, "we can reduce AWS spend by x amount with no performance impact"
+Discuss that it is cleanup and to stop paying for resources we are not using.
 ---
 
 ## Self-Assessment
