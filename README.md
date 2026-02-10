@@ -89,9 +89,9 @@ Understand your spending over time.
 **📸 Screenshot 2:** 6-month cost trend
 
 **📋 Record in solution file:**
-- Total spend (last 6 months): $__________
-- Average monthly: $__________
-- Highest month: __________, $__________
+- Total spend (last 6 months): $0
+- Average monthly: $0
+- Highest month: N/A, $0
 
 ### Step 3: Daily Cost Analysis
 
@@ -112,9 +112,7 @@ Identify daily spending patterns.
 
 **📋 Observations:**
 ```
-_____________________________________________________________
-_____________________________________________________________
-_____________________________________________________________
+N/A (0 spend)
 ```
 
 ---
@@ -161,9 +159,9 @@ Analyze compute costs in detail.
 
 **📋 EC2 Insights:**
 ```
-Most expensive instance type: ___________________________
-Total EC2 cost last month: $___________________________
-Percentage of total bill: ________%
+Most expensive instance type: 0
+Total EC2 cost last month: $0
+Percentage of total bill: 0%
 ```
 
 ### Step 6: Analyze S3 Storage Costs
@@ -183,11 +181,10 @@ Review storage and data transfer costs.
 
 **📋 S3 Analysis:**
 ```
-Total S3 cost: $___________________________
-Storage cost: $___________________________
-Request cost: $___________________________
-Data transfer cost: $___________________________
-```
+Total S3 cost: $0
+Storage cost: $0
+Request cost: $0
+Data transfer cost: $0
 
 ---
 
@@ -207,11 +204,11 @@ Identify regional cost distribution.
 
 **📋 Regional Analysis:**
 ```
-Most expensive region: ___________________________
-Cost: $___________________________
+Most expensive region: 0
+Cost: $0
 
 Are you using resources in regions you don't need?
-___________________________________________________________
+_n/a
 ```
 
 ### Step 8: Filter by Tag (if available)
@@ -396,14 +393,7 @@ Use built-in recommendations.
 **📸 Screenshot 16:** Cost optimization recommendations
 
 **📋 Top 3 Recommendations:**
-1. __________________________________________________________
-   Potential savings: $__________/month
-
-2. __________________________________________________________
-   Potential savings: $__________/month
-
-3. __________________________________________________________
-   Potential savings: $__________/month
+1. N/A
 
 ### Step 17: Identify Idle Resources
 
@@ -436,9 +426,9 @@ aws ec2 describe-addresses \
 
 **📋 Idle Resources Found:**
 ```
-Unattached EBS volumes: _____ (Total size: _____ GB)
-Unassociated Elastic IPs: _____
-Stopped EC2 instances (still incurring EBS costs): _____
+Unattached EBS volumes: 0 (Total size: _____ GB)
+Unassociated Elastic IPs: 0
+Stopped EC2 instances (still incurring EBS costs): 0
 ```
 
 **📸 Screenshot 17:** Idle resources list
@@ -453,7 +443,7 @@ Estimate savings with Reserved Instances.
 3. Visit **Reserved Instances** → **Purchase Reserved Instances** (do NOT actually purchase)
 4. Compare pricing:
    - On-Demand: $__________/month
-   - 1-Year RI (no upfront): $__________/month
+   - 1-Year RI (no upfront): $4.75/month
    - Savings: __________% 
 
 **📋 RI Opportunity Analysis:**
